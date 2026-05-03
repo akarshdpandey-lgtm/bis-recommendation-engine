@@ -1,0 +1,112 @@
+[
+  {
+    "id": "PUB-01",
+    "retrieved_standards": [
+      "IS  8112",
+      "IS  8041",
+      "IS 269",
+      "IS  269",
+      "IS 8042"
+    ],
+    "latency_seconds": 0.2194
+  },
+  {
+    "id": "PUB-02",
+    "retrieved_standards": [
+      "IS 383",
+      "IS\n5119 (Part 1)",
+      "IS  383",
+      "IS 9142",
+      "IS  1195"
+    ],
+    "latency_seconds": 0.0216
+  },
+  {
+    "id": "PUB-03",
+    "retrieved_standards": [
+      "IS 458",
+      "IS 1784",
+      "IS 13356",
+      "IS 784",
+      "IS\n458"
+    ],
+    "latency_seconds": 0.0214
+  },
+  {
+    "id": "PUB-04",
+    "retrieved_standards": [
+      "IS 1127",
+      "IS 6165",
+      "IS 1130",
+      "IS\n1127",
+      "IS 2185 (Part 2) 1983 Specification for concrete masonry\nunits : Part 2 Hollow and solid lightweight  concrete blocks (first revision).\nTABLE 1 PHYSICAL REQUIREMENTS\n     Type and Grade\n         Minimum Compressive\nMaximum average water\n            Absorption\nStrength\n       with oven-dry mass of concrete\nAverage of\nIndividual\nLess than 1360\nLess than 1600\n8 units, Min\nunits, Min\n(1)\n   (2)\n (3)\n  (4)\n  (5)\nHollow,load bearing\nN/mm2\n             N/mm2\n Kg/m3\nKg/m3\nGrade A\n7.0\n5.5\n     -\n290\nGrade B\n5.0\n4.0\n    320\n  -\nHollow, Non-load bearing\n4.0\n3.5\n      -\n  -\nSolid ,load bearing\nGrade A\n12.5\n                10.8\n      -\n290\nGrade B\n8.5\n7.0\n    320\n  -\n \n\n--- PAGE 39 ---\n1.27\nSP  21 : 2005\n1. Scope— Covers the requirements of autoclaved\ncellular (aerated) concrete blocks having density up to\n1 000 kg/ m3.\nNote — Autoclaved means team curing of concrete products,\nsandlime bricks, asbestos cement products, hydrous calcium\nsilicate insulation products, or cement in an autoclave at\nmaximum ambient temperatures generally between 170 and\n215oC.\n2. Dimensions and Tolerances\n2.1 Nominal Dimensions\nLength\n400, 500 or 600 mm\nHeight\n200, 250 or 300 mm\nWidth\n100, 150, 200 or 250 mm\nNote 1—\nActual dimensions shall be 10mm short of\nthe nominal dimensions (or 6 mm short in special cases where\nfiner jointing is specified).\nNote 2 —\n In addition, block shall be manufactured in\nhalf lengths of 200, 250 or 300 mm to correspond to the full\nlengths.\n2.2  Tolerance —   Not more than  \n5 mm in length\nand \n3 mm in height and width of the unit.\n3. Classification— Classified into two grades\n(See Table 1).\n4. Physical Requirements\n4.1General — All units shall be sound and free of\ncracks and other defects .\n4.2  For block density, compressive strength and thermal\nconductivity (See Table  1).\n4.3 Drying Shrinkage — Shall not be more than 0.05\npercent for Grade 1 blocks and 0.10 percent for Grade 2\nblocks.\nSUMMARY OF\nIS  2185 (PART 3)"
+    ],
+    "latency_seconds": 0.0189
+  },
+  {
+    "id": "PUB-05",
+    "retrieved_standards": [
+      "IS  1626(Part 3)",
+      "IS 13008",
+      "IS 459",
+      "IS 14241",
+      "IS  12866"
+    ],
+    "latency_seconds": 0.0223
+  },
+  {
+    "id": "PUB-06",
+    "retrieved_standards": [
+      "IS 455",
+      "IS\n12089",
+      "IS 269",
+      "IS  12269",
+      "IS 3812"
+    ],
+    "latency_seconds": 0.0202
+  },
+  {
+    "id": "PUB-07",
+    "retrieved_standards": [
+      "IS 1489(Part 2)",
+      "IS 269",
+      "IS\n1489",
+      "IS 1344",
+      "IS 3812"
+    ],
+    "latency_seconds": 0.0185
+  },
+  {
+    "id": "PUB-08",
+    "retrieved_standards": [
+      "IS 3466",
+      "IS 4032",
+      "IS 1489(Part 2)",
+      "IS 3182",
+      "IS\n9142"
+    ],
+    "latency_seconds": 0.0193
+  },
+  {
+    "id": "PUB-09",
+    "retrieved_standards": [
+      "IS 6909",
+      "IS  6909",
+      "IS 6452",
+      "IS\n4032",
+      "IS 12330"
+    ],
+    "latency_seconds": 0.0205
+  },
+  {
+    "id": "PUB-10",
+    "retrieved_standards": [
+      "IS  8041",
+      "IS 8042",
+      "IS 8043",
+      "IS  8112",
+      "IS 269"
+    ],
+    "latency_seconds": 0.0171
+  }
+]

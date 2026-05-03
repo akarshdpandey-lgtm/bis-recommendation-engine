@@ -1,0 +1,6 @@
+{
+  "hit_rate_at_3": 90.0,
+  "mrr_at_5": 0.7367,
+  "avg_latency_seconds": 0.04,
+  "num_queries_evaluated": 10
+}
